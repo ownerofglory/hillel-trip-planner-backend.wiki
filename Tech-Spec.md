@@ -1,8 +1,8 @@
 # Technical Specification
 
 ### Overview
-- *Purpose*: define technical architecture for Hillel Trip Planner
-- *Scope*: Includes frontend and backend development, database design, intergrations and deployment
+- **Purpose**: define technical architecture for Hillel Trip Planner
+- **Scope**: Includes frontend and backend development, database design, intergrations and deployment
 
 ## Frontend development
 1. Tech Stack
